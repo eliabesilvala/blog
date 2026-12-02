@@ -7,38 +7,46 @@ description: Notícias, meliponicultura, tecnologia, tutoriais e muito mais!
 twitter_username: eliabesilvala
 github_username: eliabesilvala
 minimal_mistakes_skin: dark
+
+# Busca
 search: true
+search_full_content: true
+
 title_separator: "|"
-google_analytics: G-H6YBMH7RT3
+
+# Google Analytics 4
+analytics:
+  provider: "google-gtag"
+  google:
+    tracking_id: "G-H6YBMH7RT3"
+    anonymize_ip: false
 
 # Build settings
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
 
 # Outputting
-url: https://eliabesilva.com.br
+url: "https://eliabesilva.com.br"
+baseurl: ""
 permalink: /:categories/:title/
-paginate: 3 # amount of posts to show
-paginate_path: /page:title/
-timezone: America/Recife # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+paginate: 5
+paginate_path: /page:num/
+timezone: America/Recife
 
 include:
   - _pages
   - _includes
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
 
-# Plugins (previously gems:)
+# Plugins
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
@@ -46,20 +54,16 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
-  - jekyll-admin
-  - minimal-mistakes-jekyll
-  - webrick
-  - jekyll-admin
-  
+  - jekyll-seo-tag
 
 author:
   name   : "Eliabe da Silva"
   avatar : "/assets/images/bio-photo.jpg"
   bio    : "Notícias, meliponicultura, tecnologia, tutoriais e muito mais!"
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/eliabesilvala"
+    - label: "X (Twitter)"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/eliabesilvala"
@@ -69,9 +73,9 @@ author:
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/eliabesilvala"
+    - label: "X (Twitter)"
+      icon: "fab fa-fw fa-x-twitter"
+      url: "https://x.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/eliabesilvala"
@@ -79,8 +83,8 @@ footer:
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/eliabesilvala"
     - label: "Filie-se ao PSOL"
-      icon: "fab fa-fw fa-sun"
-      url: "https://forms.gle/ABtW7a31keEaP6A4A"  
+      icon: "fas fa-fw fa-sun"
+      url: "https://forms.gle/ABtW7a31keEaP6A4A"
 
 defaults:
   # _posts

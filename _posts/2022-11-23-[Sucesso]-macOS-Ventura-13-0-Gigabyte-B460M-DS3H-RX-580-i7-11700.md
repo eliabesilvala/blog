@@ -1,7 +1,6 @@
 ---
-title: "[Sucesso]-macOS-Ventura-13-0-Gigabyte-B460M-DS3H-RX-580-i7-11700. Boot de 22 segundos"
-header:
-  teaser: /assets/images/detalheMacOsVenturaTeaser.jpg
+title: "[Sucesso] macOS Ventura 13.0 - Gigabyte B460M DS3H + RX 580 + i7-11700 (Boot de 22s)"
+teaser: /assets/images/detalheMacOsVenturaTeaser.jpg
 excerpt_separator: "<!--more-->"
 categorias:
   - Blog
