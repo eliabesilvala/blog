@@ -1,17 +1,19 @@
 ---
-title: "[Sucesso] macOS Ventura 13.0 - Gigabyte B460M DS3H + RX 580 + i7-11700 (Boot de 22s)"
-teaser: /assets/images/detalheMacOsVenturaTeaser.jpg
-excerpt_separator: "<!--more-->"
-categorias:
-  - Blog
-  - TI
-  - SO
-tags:
+title: "[Sucesso] macOS Ventura 13.0 - Gigabyte B460M DS3H + RX 580 + i7-11700"
+date: 2023-05-10
+categories:
+  - Tecnologia
   - Hackintosh
-  - macOS Ventura
-  - DIY
-  - Faça você mesmo
+tags:
+  - macOS
+  - OpenCore
+excerpt: "Guia rápido de como atualizei um Hackintosh com placa B460M DS3H, RX 580 e i7-11700 para o macOS Ventura com boot em 22 segundos."
+header:
+  teaser: /assets/images/detalheMacOsVenturaTeaser.jpg
+  overlay_image: /assets/images/detalheMacOsVenturaTeaser.jpg
+  overlay_filter: 0.5 # Escurece a imagem em 50% para o título branco ficar legível
 ---
+
 
 ![Imagem da instalação](/assets/images/detalheMacOsVenturaTeaser.jpg){: .align-center}
 
